@@ -37,7 +37,7 @@ class UUIDField extends DBVarchar
      * @inheritDoc
      * @codeCoverageIgnore
      */
-    public function requireField()
+    public function requireField(): void
     {
         $this->size = self::UUID_MAX_LENGTH;
 
