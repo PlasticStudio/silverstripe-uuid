@@ -48,7 +48,7 @@ class UUIDField extends DBVarchar
             throw new InvalidArgumentException(sprintf('The given UUID version (%s) is not valid.', $version));
         }
 
-        return parent::requireField();
+        parent::requireField();
     }
 
     public static function generate_uuid()
