@@ -4,11 +4,11 @@ namespace Madmatt\UUID;
 
 use SilverStripe\Forms\FieldList;
 use SilverStripe\Forms\ReadonlyField;
-use SilverStripe\ORM\DataExtension;
+use SilverStripe\Core\Extension;
 use SilverStripe\ORM\DataObject;
 use SilverStripe\ORM\DB;
 
-class UUIDExtension extends DataExtension
+class UUIDExtension extends Extension
 {
     private static $db = [
         'UUID' => UUIDField::class
